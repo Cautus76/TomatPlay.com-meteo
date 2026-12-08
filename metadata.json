@@ -1,0 +1,6 @@
+{
+  "name": "TomatPlay Meteo — Trávník",
+  "description": "Meteorologická stanice pro Trávník (Liberecký kraj): radar srážek a sněžení ČHMÚ s historií a předpovědí a 3denní předpověď z yr.no.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
